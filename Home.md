@@ -35,8 +35,6 @@ If these variables are not already set (you can check by typing `env` in the ter
     $XDG_STATE_HOME  = $HOME/.local/state
     
 
-## Homebrew
-
 ## Neovim Lua
 
 Starting completely from the beginning. First create a `nvim` directory in `$XDG_CONFIG_HOME`. Inside that create a Lua directory `lua`. This directory will contain files that we will require in what was our .nvimrc, because we are requiring them they can be in any structure that's best for our head. There doesn't seem to be a consistent structure people use. This is mine. 
@@ -56,7 +54,4 @@ Starting completely from the beginning. First create a `nvim` directory in `$XDG
     utils.lua
 
  A plugin directory is already on the runtimepath. So create the directory. `$XDG_CONFIG_HOME/nvim/plugin` this is where all configuration files for plugins will live (they do not need to be required from init.lua). The actual plugins are no longer kept in .config, This directory is purely for configuration files.
-
-
-## Iterm 2
 
