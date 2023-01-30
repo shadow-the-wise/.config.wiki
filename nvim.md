@@ -20,3 +20,9 @@ Starting completely from the beginning. First create a `nvim` directory in `$XDG
 
 ## Plugins
 
+## keymaps
+
+## options
+
+## commands
+
