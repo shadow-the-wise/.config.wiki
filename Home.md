@@ -26,7 +26,9 @@ There is a single base directory relative to which user-specific non-essential (
 
     $XDG_CACHE_HOME
 
-If these variables are not already set they should be added to `.zshenv` create the zshenv file if it does not exist. This will be the only file that remains in the `$HOME` dir all other configuration files will reside in the `.config` directory.
+### Env
+
+If these variables are not already set (you can check by typing `env` in the terminal) they should be added to `.zshenv` create the zshenv file if it does not exist. This will be the only file that remains in the `$HOME` dir all other configuration files will reside in the `.config` directory.
 
     $XDG_DATA_HOME   = $HOME/.local/share 
     $XDG_CONFIG_HOME = $HOME/.config
