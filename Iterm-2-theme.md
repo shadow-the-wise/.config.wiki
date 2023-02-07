@@ -1,6 +1,6 @@
 ## Install Theme
 
-- find a iterm color theme you like (the file will be a `*.termcolors` file.
+- find a iterm color theme you like (the file will be a `*.termcolors` file).
 - save it in downloads
 
 open the Iterm terminal and navigate to the presets.
