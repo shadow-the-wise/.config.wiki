@@ -32,7 +32,10 @@ Starting completely from the beginning. First create a `nvim` directory in `$XDG
 ## init.lua
 
 Each init file within the directory is used to require the files in the directory. The main init.lua which is akin to the `vimrc`
-requires each of the init files in the directories. `require(lsp.init)` and `require(keymaps.init)`
+requires each of the init files in the directories. Example:
+
+    require(lsp.init) 
+    require(keymaps.init)
 
 
 ## plugin
