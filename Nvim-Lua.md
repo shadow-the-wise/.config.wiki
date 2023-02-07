@@ -42,8 +42,6 @@ requires each of the init files in the directories. Example:
 
  A plugin directory is already on the runtimepath. So create the directory. `$XDG_CONFIG_HOME/nvim/plugin` this is where all configuration files for plugins will live (they do not need to be required from init.lua). The actual plugins are no longer kept in .config, This directory is purely for configuration files.
 
-## Plugins
-
 ## keymaps
 
 ## options
