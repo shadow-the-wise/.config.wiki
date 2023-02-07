@@ -1,4 +1,14 @@
-## Neovim Lua
+# Neovim Lua
+
+## Theme
+
+Find a theme consistent with the terminal. In my case this is Nord theme. 
+
+    https://www.nordtheme.com/ 
+
+Enable `set.termguicolors = true` in nvim. This will expand the colors to the 256 hex color palette.
+
+## Directory setup
 
 Starting completely from the beginning. First create a `nvim` directory in `$XDG_CONFIG_HOME`. Inside that create a Lua directory `lua`. This directory will contain files that we will require in what was our .nvimrc, because we are requiring them they can be in any structure that's best for our head. There doesn't seem to be a consistent structure people use. This is mine. 
 
