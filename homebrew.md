@@ -15,3 +15,5 @@ This script installs Homebrew to its default, supported, best prefix (/usr/local
 - brew info <app or package name> (information on the app after installation)
 
 - brew list (list installed packages))
+
+- brew uninstall <app or package name> (remove package)
