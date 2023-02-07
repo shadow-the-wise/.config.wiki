@@ -1,5 +1,3 @@
-# Neovim Lua
-
 ## Theme
 
 Find a theme consistent with the terminal. In my case this is Nord theme. `https://www.nordtheme.com/` 
