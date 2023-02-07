@@ -2,9 +2,7 @@
 
 ## Theme
 
-Find a theme consistent with the terminal. In my case this is Nord theme. 
-
-    https://www.nordtheme.com/ 
+Find a theme consistent with the terminal. In my case this is Nord theme. `https://www.nordtheme.com/` 
 
 Enable `set.termguicolors = true` in nvim. This will expand the colors to the 256 hex color palette.
 
