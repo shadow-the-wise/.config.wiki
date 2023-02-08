@@ -9,7 +9,7 @@ This script installs Homebrew to its default, supported, best prefix (/usr/local
 To manage all brews use bundle. This will create a list of all installed packages. Next time your doing a setup it will be easy to remember what was installed.
 
     brew install bundle
-    brew bundle dump
+    brew bundle dump --force --file=~/.config/homebrew/Brewfile
 
 ## frequent commands
 
