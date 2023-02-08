@@ -6,12 +6,10 @@ This script installs Homebrew to its default, supported, best prefix (/usr/local
 
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-To manage all brews use bundle.
+To manage all brews use bundle. This will create a list of all installed packages. Next time your doing a setup it will be easy to remember what was installed.
 
     brew install bundle
     brew bundle dump
-
-This will create a file of all things installed.
 
 ## frequent commands
 
