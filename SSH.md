@@ -11,7 +11,7 @@ To create a SSH key, type:
 
     ssh-keygen -t rsa -C "<TYPE-EMAIL>"
 
-a message will be displayed:
+A message will be displayed:
 
 ## Generating public/private rsa key pair
 
