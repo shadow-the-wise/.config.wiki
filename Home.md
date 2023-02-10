@@ -1,4 +1,4 @@
-![](https://github.com/shadow-the-wise/images/blob/master/.config-images/macos-setup.png)
+![](https://github.com/shadow-the-wise/images/blob/master/config-images/macos-setup.png)
 
 ## Configuration files
 
