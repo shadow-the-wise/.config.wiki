@@ -6,6 +6,6 @@ This is a full system setup.
 
 2. [HomeBrew](https://github.com/shadow-the-wise/.config/wiki/2.-Homebrew) (Mac Os package management)
 
-3. [Iterm2]() (terminal setup)
+3. [Iterm2](https://github.com/shadow-the-wise/.config/wiki/3.-Iterm-2) (terminal setup)
 
 4. [NeoVim](https://github.com/shadow-the-wise/.config/wiki/4.-Nvim-Lua) (text editor / IDE)
