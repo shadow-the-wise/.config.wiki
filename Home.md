@@ -1,3 +1,5 @@
+![](https://github.com/shadow-the-wise/images/blob/master/.config-images/macos-setup.png)
+
 ## Configuration files
 
 This is a full system setup.
