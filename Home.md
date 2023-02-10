@@ -8,4 +8,4 @@ This is a full system setup.
 
 3. [Iterm2]() (terminal setup)
 
-4. [NeoVim]() (text editor / IDE)
+4. [NeoVim](https://github.com/shadow-the-wise/.config/wiki/4.-Nvim-Lua) (text editor / IDE)
