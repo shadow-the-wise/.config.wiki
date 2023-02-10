@@ -1,6 +1,6 @@
 macOS does come with a binary at /usr/bin/git, however by default it's a wrapper around the command line tools installer. Running the command will print the following and return immediately.
 
-> note: install requested for command line developer tools
+> note: Install requested for command line developer tools
 A prompt will ask the user to install the command line tools, with a button that downloads and installs the toolset.
 
 
